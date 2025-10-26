@@ -1,0 +1,103 @@
+\section{Introduction to LaTeX}
+
+LaTeX is a high-quality typesetting system widely used for scientific and technical documents. This section demonstrates various LaTeX features.
+
+\subsection{Text Formatting}
+
+You can use \textbf{bold}, \textit{italic}, \underline{underline}, and \emph{emphasized} text. \textsuperscript{Super scripts} and \textsubscript{sub scripts} are also supported.
+
+\subsection{Mathematical Expressions}
+
+LaTeX excels at typesetting mathematics. Here are some examples:
+
+Inline math: The quadratic formula is $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$, which solves equations of the form $ax^2 + bx + c = 0$.
+
+Displayed mathematics:
+
+\begin{equation}
+    E = mc^2 \label{eq:einstein}
+\end{equation}
+
+The Schrödinger equation:
+\begin{equation}
+    i\hbar\frac{\partial}{\partial t}\Psi(\mathbf{r},t) = \hat{H}\Psi(\mathbf{r},t) \label{eq:schrodinger}
+\end{equation}
+
+The Maxwell equations in differential form:
+\begin{align}
+    \nabla \cdot \mathbf{E} &= \frac{\rho}{\varepsilon_0} \label{eq:maxwell1} \\
+    \nabla \cdot \mathbf{B} &= 0 \label{eq:maxwell2} \\
+    \nabla \times \mathbf{E} &= -\frac{\partial \mathbf{B}}{\partial t} \label{eq:maxwell3} \\
+    \nabla \times \mathbf{B} &= \mu_0\mathbf{J} + \mu_0\varepsilon_0\frac{\partial \mathbf{E}}{\partial t} \label{eq:maxwell4}
+\end{align}
+
+\subsection{Figures}
+
+This document includes a sample figure. As you can see in Figure~\ref{fig:sample}, we can reference figures using the \texttt{ref} command.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/placeholder}
+    \caption{A sample figure demonstrating the use of the \texttt{graphicx} package.}
+    \label{fig:sample}
+\end{figure}
+
+\subsection{Citations}
+
+LaTeX Workshop supports bibliography management through \texttt{biblatex}. For example, we can cite the work by Einstein~\cite{einstein1905} or the collective works on physics~\cite{physics}.
+
+\subsection{Lists}
+
+LaTeX supports various list types:
+
+\begin{itemize}
+    \item Bulleted list item 1
+    \item Bulleted list item 2
+    \begin{itemize}
+        \item Nested item
+        \item Another nested item
+    \end{itemize}
+    \item Bulleted list item 3
+\end{itemize}
+
+\begin{enumerate}
+    \item Numbered list item 1
+    \item Numbered list item 2
+    \item Numbered list item 3
+\end{enumerate}
+
+\subsection{Code and Monospace}
+
+You can display code using \texttt{monospace} text. This is useful for file names like \texttt{main.tex} or commands like \texttt{pdflatex}.
+
+\subsection{Tables}
+
+Here's a sample table:
+
+\begin{table}[h]
+    \centering
+    \begin{tabular}{|l|c|r|}
+        \hline
+        \textbf{Left} & \textbf{Center} & \textbf{Right} \\
+        \hline
+        Item A & 1 & 100 \\
+        Item B & 2 & 200 \\
+        Item C & 3 & 300 \\
+        \hline
+    \end{tabular}
+    \caption{A sample table.}
+    \label{tab:sample}
+\end{table}
+
+You can reference tables using Table~\ref{tab:sample}.
+
+\subsection{References and Cross-References}
+
+Throughout this document, you can see cross-references in action:
+\begin{itemize}
+    \item Equation~\eqref{eq:einstein} (Einstein's mass-energy equivalence)
+    \item Equation~\eqref{eq:schrodinger} (Schrödinger equation)
+    \item Figure~\ref{fig:sample} (sample figure)
+    \item Table~\ref{tab:sample} (sample table)
+\end{itemize}
+
